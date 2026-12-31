@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo Help Desk (practice project)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; line-height: 1.5; }
+    details { border: 1px solid #ccc; border-radius: 8px; padding: 10px 14px; margin: 10px 0; }
+    summary { cursor: pointer; font-weight: 600; }
+  </style>
+  <!-- Replace tpk_YOUR_KEY with your own site key -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js"
+    data-site-key="tpk_VPeojhpYhJhwS8aghxS67hIn" defer></script>
+</head>
+<body>
+  <h1>Demo Help Desk</h1>
+  <p>A practice project for a made-up shop. Read the answers below, or ask the chat.</p>
+
+  <details>
+    <summary>Where is my order?</summary>
+    <p>Orders arrive in 3 to 5 working days. If yours is later, send us your order number.</p>
+  </details>
+  <details>
+    <summary>Can I return something?</summary>
+    <p>Yes, within 30 days, if it is unused. Contact us first for a return label.</p>
+  </details>
+  <details>
+    <summary>I cannot sign in</summary>
+    <p>Use "Forgot password". If no email arrives in 10 minutes, check your spam folder.</p>
+  </details>
+
+  <aiconnect-chat variant="popup" system="You are a warm, clear support assistant for a made-up demo shop. Answer only from these facts: orders arrive in 3 to 5 working days, and late orders need an order number. Returns are accepted within 30 days for unused items, after contacting support for a label. For sign-in trouble, use Forgot password and check spam after 10 minutes. If the facts do not cover a question, say you do not know and suggest contacting a person. Never ask for passwords or card details."></aiconnect-chat>
+</body>
+</html>
